@@ -1,0 +1,44 @@
+
+const produtos = [
+{
+nome: "Laptop HP Core i7",
+preco: "850.000 Kz",
+imagem: "[https://via.placeholder.com/300x200?text=Laptop+HP](https://via.placeholder.com/300x200?text=Laptop+HP)"
+},
+{
+nome: "Monitor Dell 24''",
+preco: "120.000 Kz",
+imagem: "[https://via.placeholder.com/300x200?text=Monitor+Dell](https://via.placeholder.com/300x200?text=Monitor+Dell)"
+},
+{
+nome: "Teclado Mecânico RGB",
+preco: "45.000 Kz",
+imagem: "[https://via.placeholder.com/300x200?text=Teclado+RGB](https://via.placeholder.com/300x200?text=Teclado+RGB)"
+},
+{
+nome: "Mouse Gamer Logitech",
+preco: "35.000 Kz",
+imagem: "[https://via.placeholder.com/300x200?text=Mouse+Gamer](https://via.placeholder.com/300x200?text=Mouse+Gamer)"
+}
+];
+
+const container = document.getElementById("produtos");
+
+produtos.forEach((produto, index) => {
+
+const card = document.createElement("div");
+card.className = "card";
+
+card.innerHTML = `     <img src="${produto.imagem}">     <h3>${produto.nome}</h3>     <p class="preco">${produto.preco}</p>     <div id="qrcode-${index}" class="qr"></div>
+  `;
+
+container.appendChild(card);
+
+// Gerar QR Code
+new QRCode(document.getElementById(`qrcode-${index}`), {
+text: `Produto: ${produto.nome} | Preço: ${produto.preco}`,
+width: 100,
+height: 100
+});
+
+});

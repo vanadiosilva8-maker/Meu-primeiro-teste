@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Loja Informática Online</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Biblioteca QR Code -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+</head>
+<body>
+
+<header>
+  <h1>💻 Loja de Equipamentos Informáticos</h1>
+  <p>Venda Online de Computadores e Acessórios</p>
+</header>
+
+<section id="produtos" class="grid"></section>
+
+<footer>
+  <p>© 2026 Loja Informática - Todos os direitos reservados</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
